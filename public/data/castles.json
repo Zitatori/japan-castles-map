@@ -1,0 +1,98 @@
+// castles.json（まずはここに 12＋有名再建 を入れる）
+[
+  {
+    "id": "himeji",
+    "name_ja": "姫路城",
+    "name_en": "Himeji Castle",
+    "type": "現存天守",
+    "prefecture": "兵庫県",
+    "city": "姫路市",
+    "lat": 34.839,
+    "lng": 134.693,
+    "tags": ["桜", "白亜", "世界遺産", "ライトアップ"],
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Himeji_Castle_Main_Keep_2024.jpg",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA",
+        "caption": "春の姫路城・大天守"
+      }
+    ]
+  },
+  {
+    "id": "matsumoto",
+    "name_ja": "松本城",
+    "name_en": "Matsumoto Castle",
+    "type": "現存天守",
+    "prefecture": "長野県",
+    "city": "松本市",
+    "lat": 36.238,
+    "lng": 137.969,
+    "tags": ["黒塗り", "国宝", "夜景"],
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Matsumoto_Castle_at_night.jpg",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA",
+        "caption": "夜の松本城"
+      }
+    ]
+  },
+  {
+    "id": "inuyama",
+    "name_ja": "犬山城",
+    "name_en": "Inuyama Castle",
+    "type": "現存天守",
+    "prefecture": "愛知県",
+    "city": "犬山市",
+    "lat": 35.387,
+    "lng": 136.939,
+    "tags": ["国宝", "木曽川", "天守からの眺め"],
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Inuyama_Castle.jpg",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA",
+        "caption": "犬山城と木曽川"
+      }
+    ]
+  },
+  {
+    "id": "osaka",
+    "name_ja": "大阪城",
+    "name_en": "Osaka Castle",
+    "type": "復元天守",
+    "prefecture": "大阪府",
+    "city": "大阪市",
+    "lat": 34.687,
+    "lng": 135.526,
+    "tags": ["桜", "夜景", "公園"],
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Osaka_Castle_2023.jpg",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA",
+        "caption": "大阪城天守閣"
+      }
+    ]
+  },
+  {
+    "id": "nagoya",
+    "name_ja": "名古屋城",
+    "name_en": "Nagoya Castle",
+    "type": "復元天守（再建中・木造計画あり）",
+    "prefecture": "愛知県",
+    "city": "名古屋市",
+    "lat": 35.183,
+    "lng": 136.899,
+    "tags": ["金鯱", "二之丸庭園"],
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nagoya_Castle_and_Hommaru_Palace.jpg",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA",
+        "caption": "名古屋城と本丸御殿"
+      }
+    ]
+  }
+]
